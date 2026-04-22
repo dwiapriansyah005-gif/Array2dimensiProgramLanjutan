@@ -43,6 +43,22 @@ public class Percobaan1 {
         System.out.println("Jumlah= " + jumlah);
         System.out.println("Rata-Rata= " + ratarata);
         
-       
+       //menjumlah semua index ganjil
+        int jumlahganjil = 0;
+
+        for (int a = 0; a < data.length; a++) {
+            for (int b = 0; b < data[0].length; b++) {
+                if (b % 2 != 0) {
+                    jumlahganjil += data[a][b];
+                }
+            }
+
+        }
+        System.out.println("\nSum Ganjil= " + jumlahganjil);
+
+
+        
+
+        
     }
 }
