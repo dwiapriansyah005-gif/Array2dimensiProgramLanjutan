@@ -26,7 +26,23 @@ public class Percobaan1 {
             }
             System.out.print("\n");
         }
-      
+        //Mencari rata-rata
+        int total = 0;
+        int jumlah = 0;
+
+        for (int baris = 0; baris < data.length; baris++) {
+            for (int kolom = 0; kolom < data[0].length; kolom++) {
+
+                total += data[baris][kolom];
+                jumlah++;
+            }
+        }
+        double ratarata = (double) total / jumlah;
+
+        System.out.println("Total= " + total);
+        System.out.println("Jumlah= " + jumlah);
+        System.out.println("Rata-Rata= " + ratarata);
         
+       
     }
 }
