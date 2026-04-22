@@ -57,7 +57,35 @@ public class Percobaan1 {
         System.out.println("\nSum Ganjil= " + jumlahganjil);
 
 
+        // Input nilai yang dicari &  merubahnya menjadi nilai baru
+        int cari = Integer.parseInt(JOptionPane.showInputDialog("Masukkan angka yang dicari: "));
+
         
+        boolean ditemukan = false;
+        for (int a = 0; a < data.length; a++) {
+            for (int b = 0; b < data[a].length; b++) {
+                if (data[a][b] == cari) {
+                    JOptionPane.showMessageDialog(null, "Ditemukan dibaris " + a + ", dikolom " + b);
+
+                    int nilaibaru = Integer.parseInt(JOptionPane.showInputDialog("Masukan nilai baru untuk mengganti: "));
+                    data[a][b] = nilaibaru;
+
+                    ditemukan = true;
+
+                }
+            }
+        }
+        if (!ditemukan) {
+            JOptionPane.showMessageDialog(null, "Angka tidak ditemukan dalam array.");
+        }
+
+        System.out.println("\nArray setelah diubah: ");
+        for (int a = 0; a < data.length; a++) {
+            for (int b = 0; b < data[a].length; b++) {
+                System.out.print(data[a][b] + "");
+            }
+            System.out.println();
+        }
 
         
     }
